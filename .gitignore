@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Images / video / data outputs
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.fits
+*.ecsv
+*.parquet
+*.csv
+*.hdf5
+*.h5
+*.npy
+*.npz
+
+# BPS submission artifacts
+submit/
+
+# Editor backup files
+*~
+*.swp
+*.swo
+
+# Scratch notebooks
+Untitled*.ipynb
+Untitled[0-9]*.ipynb
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
